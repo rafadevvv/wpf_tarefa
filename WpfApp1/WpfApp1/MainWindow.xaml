@@ -9,6 +9,7 @@
     <Grid>
         <TextBox HorizontalAlignment="Center" Margin="0,217,0,0" TextWrapping="Wrap" Text="ola mundo" VerticalAlignment="Top" Width="65" TextChanged="TextBox_TextChanged"/>
         <Rectangle HorizontalAlignment="Center" Height="100" Margin="0,251,0,0" Stroke="Black" VerticalAlignment="Top" Width="100"/>
+        <Button Content="Aqui" HorizontalAlignment="Center" Margin="0,184,0,0" VerticalAlignment="Top"/>
 
     </Grid>
 </Window>
