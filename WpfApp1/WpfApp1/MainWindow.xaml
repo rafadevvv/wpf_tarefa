@@ -8,6 +8,7 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <TextBox HorizontalAlignment="Center" Margin="0,217,0,0" TextWrapping="Wrap" Text="ola mundo" VerticalAlignment="Top" Width="65" TextChanged="TextBox_TextChanged"/>
+        <Rectangle HorizontalAlignment="Center" Height="100" Margin="0,251,0,0" Stroke="Black" VerticalAlignment="Top" Width="100"/>
 
     </Grid>
 </Window>
